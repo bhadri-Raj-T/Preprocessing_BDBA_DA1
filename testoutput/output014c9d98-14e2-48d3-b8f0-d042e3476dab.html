@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <title>Top 10 Countries by Population</title>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+    <div id='target' ></div>
+        <script>
+        var target_target = document.getElementById('target');
+        var layout = {
+    title: 'Top 10 Countries by Population',
+    height: 700,
+    width: 900,
+
+
+};
+
+var trace0 =
+{
+x: ["India","China","United States","Indonesia","Pakistan","Nigeria","Brazil","Bangladesh","Russia","Ethiopia"],
+y: [1.476625576E9, 1.412914089E9, 3.49035494E8, 2.87886782E8, 2.59299791E8, 2.42431832E8, 2.13562666E8, 1.77818044E8, 1.43394458E8, 1.38902185E8],
+orientation: 'v',
+xaxis: 'x',
+yaxis: 'y',
+type: 'bar',
+name: '',
+};
+
+        var data = [ trace0];
+Plotly.newPlot(target_target, data, layout);            </script>
+
+</body>
+</html>
